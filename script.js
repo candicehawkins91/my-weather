@@ -1,3 +1,11 @@
+function fetchNewOrleansWeather(){
+    console.log("Weather for New Orleans")
+}
+
+
+
+
+
 let newOrleansWeather = {
   latitude: 29.95653,
   longitude: -90.07374,
